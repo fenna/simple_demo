@@ -1,6 +1,5 @@
 # Simple demo project
 
 A small Python project demonstrating Sphinx documentation Usage and github pages 
-
-
+automatically build with github actions
 
