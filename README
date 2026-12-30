@@ -1,0 +1,18 @@
+# Simple Calculator
+
+A small Python project demonstrating basic
+mathematical operations.
+
+## Features
+
+- Addition
+- Subtraction
+- Multiplication
+- Division
+
+## Usage
+
+```python
+from calculator import add
+
+print(add(2, 3))
